@@ -1,0 +1,46 @@
+:root { --ink: #292b28; --cream: #f0ecdf; --red: #9b4134; --gold: #9b4134; }
+body { background: #f0ecdf; }
+.site-header { border-color: #292b2860; }
+.brand { letter-spacing: 1px; }
+.header-cta, .button { border-radius: 0; }
+.hero { min-height: 700px; background: #f0ecdf; }
+.hero::before { top: 45px; right: 6%; bottom: 45px; width: 39%; border-radius: 0; filter: grayscale(.8); background: linear-gradient(#413a3020, #413a3020), url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85") center / cover; }
+.hero::after { content: "온기  /  TABLE & FIRE"; right: 7%; bottom: 60px; color: #fff; }
+.hero h1, h2 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.05em; }
+.hero h1 { max-width: 55%; font-size: clamp(64px, 7vw, 100px); line-height: 1.03; }
+.hero h1 em, h2 em { font-style: italic; }
+.hero-copy { color: #625e54; }
+.hero-bottom { color: #625e54; }
+.ticker { color: #eee8dc; background: #353a34; }
+.ticker span { color: #dfa795; }
+.intro-text, .steps p { color: #6b695f; }
+.steps { gap: 0; border-top: 1px solid #292b2860; border-bottom: 1px solid #292b2860; }
+.steps article, .steps article:nth-child(2), .steps article:nth-child(3) { border: 0; border-radius: 0; background: transparent; }
+.steps article + article { border-left: 1px solid #292b2860; }
+.steps h3, .food-overlay h3 { font-family: Georgia, serif; }
+.food { color: #292b28; background: #e0d9c9; }
+.section-heading > p { color: #625e54; }
+.section-heading h2 em { color: #9b4134; }
+.food-card, .food-card-large { height: 430px; border-radius: 0; }
+.food-card:nth-child(2), .food-card:nth-child(3) { margin-top: 0; }
+.food-card img { filter: saturate(.65); }
+.food-overlay { color: #fff; }
+.space { background: #cbc9bb; }
+.space-image { margin: 0; border-radius: 0; filter: grayscale(.65); }
+.space-content > p:not(.eyebrow), .visit-inner > p:not(.eyebrow) { color: #5c5c53; }
+.visit { background: #ede7d7; }
+footer { background: #353a34; }
+@media (max-width: 850px) {
+  .hero { min-height: 780px; }
+  .hero::before { top: auto; right: 24px; bottom: 24px; width: 58%; height: 44%; border-radius: 0; }
+  .hero h1 { max-width: none; }
+  .hero::after { right: 35px; bottom: 40px; }
+  .food-card, .food-card-large { height: 350px; }
+}
+@media (max-width: 560px) {
+  .hero { min-height: 800px; }
+  .hero::before { width: 70%; height: 37%; }
+  .hero h1 { font-size: clamp(54px, 12vw, 68px); }
+  .steps article + article { border-top: 1px solid #292b2860; border-left: 0; }
+  .food-card, .food-card-large { height: 380px; }
+}

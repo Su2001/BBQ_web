@@ -1,0 +1,50 @@
+:root { --ink: #f4ede2; --cream: #1b1917; --red: #df6347; --gold: #efbd73; }
+body { background: #1b1917; }
+.site-header { position: absolute; top: 0; width: 100%; color: #fff; border-color: #ffffff40; }
+.header-cta { border-color: #ffffff90; }
+.header-cta:hover { color: #1b1917; background: #fff; }
+.hero { height: 100svh; min-height: 700px; max-height: 1000px; color: #fff; background: linear-gradient(90deg, #171411f0, #17141182 65%, #17141155), url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2200&q=85") center / cover; }
+.hero::before, .hero::after { display: none; }
+.hero-content { padding-top: 85px; }
+.hero h1 { max-width: 850px; font-weight: 700; text-transform: uppercase; }
+.hero-copy { color: #ded8ce; }
+.button { border-radius: 2px; }
+.button-outline { border-color: #ffffff80; }
+.button-outline:hover { color: #1b1917; background: #fff; }
+.hero-bottom { color: #ded8ce; }
+.hero-side { right: 35px; color: #fff; }
+.ticker { color: #fff; background: #b63f2f; }
+.intro-text, .steps p { color: #c1b8ab; }
+.intro-text p:first-child { color: #f4ede2; }
+.steps article, .steps article:nth-child(2), .steps article:nth-child(3) { border-color: #ffffff35; border-radius: 0; background: #25221f; }
+.food { color: #1e1a17; background: #e8dfd1; }
+.section-heading > p { color: #5e564e; }
+.section-heading h2 em { color: #b43e2d; }
+.food-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+.food-card, .food-card-large { height: 470px; border-radius: 0; }
+.food-card:nth-child(2), .food-card:nth-child(3) { margin-top: 0; }
+.food-overlay { color: #fff; }
+.space { color: #fff; background: #8d392c; }
+.space-image { margin: 0; border-radius: 0; }
+.space-content > p:not(.eyebrow) { color: #f2dfd3; }
+.space-content .gold, .space-content h2 em { color: #f4c783; }
+.space-stamp { border-color: #ffffff80; }
+.visit { color: #f4ede2; background: #29231f; }
+.visit-inner > p:not(.eyebrow) { color: #d3c7ba; }
+.button-cream { color: #1b1917; background: #f4ede2; }
+footer { background: #100f0e; }
+@media (max-width: 850px) {
+  .menu-toggle { color: #fff; }
+  .mobile-nav:not([hidden]) { color: #fff; background: #1b1917; }
+  .hero { min-height: 740px; align-items: center; }
+  .hero h1 { max-width: 100%; }
+  .hero-content { padding-top: 85px; }
+  .hero-bottom { left: 24px; }
+  .hero-side { right: 20px; }
+  .food-card, .food-card-large { height: 380px; }
+}
+@media (max-width: 560px) {
+  .hero { min-height: 700px; }
+  .hero-bottom { max-width: none; }
+  .food-card, .food-card-large { height: 380px; }
+}

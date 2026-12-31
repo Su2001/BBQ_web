@@ -1,0 +1,9 @@
+@media (max-width: 560px) {
+  h2 { font-size: clamp(36px, 10.5vw, 52px); }
+  .hero { min-height: 920px; }
+  .style-picker { right: 8px; bottom: 8px; gap: 7px; padding: 8px; }
+  .style-picker label { font-size: 10px; }
+  .style-picker select { max-width: 145px; }
+  footer { padding-bottom: 110px; }
+}
+

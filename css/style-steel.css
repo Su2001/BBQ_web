@@ -1,0 +1,53 @@
+:root { --ink: #f2f1e9; --cream: #1d2222; --red: #ff8248; --gold: #ffb06e; }
+body { background: #1d2222; }
+.site-header { position: absolute; top: 0; width: 100%; color: #fff; border-color: #ffffff60; }
+.brand span { color: #ff8248; }
+.header-cta { border-color: #fff; border-radius: 0; }
+.header-cta:hover { color: #1d2222; background: #fff; }
+.hero { min-height: 740px; height: 100svh; max-height: 1000px; color: #fff; background: linear-gradient(90deg, #121818f2, #1218189c 65%, #12181870), url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2000&q=85") center / cover; }
+.hero::before { top: 0; right: 9%; bottom: 0; width: 1px; border-radius: 0; background: #ffffff70; }
+.hero::after { content: "FIRE / STEEL / TABLE"; right: 11%; bottom: 55px; }
+.hero-content { padding-top: 85px; }
+.hero h1 { max-width: 850px; font-weight: 700; text-transform: uppercase; }
+.hero-copy, .hero-bottom { color: #e0e4dd; }
+.hero-side { right: 4%; color: #ffb06e; }
+.button { border-radius: 0; }
+.button-red { color: #171b1b; background: #ff8248; }
+.button-red:hover { color: #171b1b; background: #fff; }
+.button-outline { border-color: #fff; }
+.ticker { color: #1d2222; background: #ff8248; }
+.ticker span { color: #5b2210; }
+.intro-text, .steps p { color: #bec9c5; }
+.intro-text p:first-child { color: #fff; }
+.steps { gap: 0; border-top: 1px solid #ffffff70; border-bottom: 1px solid #ffffff70; }
+.steps article, .steps article:nth-child(2), .steps article:nth-child(3) { border: 0; border-radius: 0; background: transparent; }
+.steps article + article { border-left: 1px solid #ffffff70; }
+.food { color: #fff; background: #303737; }
+.section-heading > p { color: #d4dfd9; }
+.section-heading h2 em { color: #ffb06e; }
+.food-card, .food-card-large { height: 450px; border-radius: 0; }
+.food-card:nth-child(2), .food-card:nth-child(3) { margin-top: 0; }
+.space { color: #fff; background: #424a48; }
+.space-image { margin: 0; border-radius: 0; }
+.space-content > p:not(.eyebrow) { color: #e0e4dd; }
+.space-content .gold, .space-content h2 em { color: #ffb06e; }
+.space-stamp { border-color: #ffb06e; }
+.visit { color: #fff; background: #1d2222; }
+.visit-inner > p:not(.eyebrow) { color: #bec9c5; }
+.button-cream { color: #1d2222; background: #ff8248; }
+footer { background: #131717; }
+@media (max-width: 850px) {
+  .menu-toggle { color: #fff; }
+  .mobile-nav:not([hidden]) { color: #fff; background: #1d2222; }
+  .hero { align-items: center; }
+  .hero::before { top: 0; right: 6%; bottom: 0; width: 1px; height: auto; border-radius: 0; }
+  .hero::after { display: none; }
+  .hero-content { padding-top: 85px; }
+  .hero h1 { max-width: none; }
+  .hero-bottom { right: 24px; left: 24px; max-width: none; }
+  .food-card, .food-card-large { height: 350px; }
+}
+@media (max-width: 560px) {
+  .steps article + article { border-top: 1px solid #ffffff70; border-left: 0; }
+  .food-card, .food-card-large { height: 380px; }
+}
